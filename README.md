@@ -55,10 +55,10 @@ I'm Victoria. Software Developer focused on:
 <summary>See blogs!</summary>
   
 <!-- BLOG-POST-LIST:START -->
- - 💯 [Migrating Serverless Workloads to Go](https://victoriacheng15.dev/blog/migrating-serverless-workloads-to-go.html)
- - 🌮 [Automating My Local Dev Env](https://victoriacheng15.dev/blog/automating-my-local-dev-env.html)
+ - 💯 [Deciphering Linux File System Access Permissions](https://victoriacheng15.dev/blog/deciphering-linux-file-system-access-permissions.html)
+ - 🌮 [Migrating Serverless Workloads to Go](https://victoriacheng15.dev/blog/migrating-serverless-workloads-to-go.html)
+ - 💫 [Automating My Local Dev Env](https://victoriacheng15.dev/blog/automating-my-local-dev-env.html)
  - 💫 [Migrating Azure Infrastructure to OpenTofu](https://victoriacheng15.dev/blog/migrating-azure-infrastructure-to-opentofu.html)
- - 💫 [Automated Tag Validation for Static Blogs](https://victoriacheng15.dev/blog/never-manually-check-blog-tags-again.html)
- - 🌮 [[Engineering Log] Building Product Observability](https://victoriacheng15.dev/blog/engineering-log-building-product-observability.html)<!-- BLOG-POST-LIST:END -->
+ - 🌮 [Automated Tag Validation for Static Blogs](https://victoriacheng15.dev/blog/never-manually-check-blog-tags-again.html)<!-- BLOG-POST-LIST:END -->
 
 </details>
