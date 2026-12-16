@@ -55,10 +55,10 @@ I'm Victoria. Software Developer focused on:
 <summary>See blogs!</summary>
   
 <!-- BLOG-POST-LIST:START -->
- - 💯 [Automating Local Git Repository Sync Operations](https://victoriacheng15.dev/blog/automating-local-git-repository-sync-operations.html)
- - 🌮 [Deciphering Linux File System Access Permissions](https://victoriacheng15.dev/blog/deciphering-linux-file-system-access-permissions.html)
+ - 💯 [Isolating Local Git Workspace Clutter](https://victoriacheng15.dev/blog/isolating-local-git-workspace-clutter.html)
+ - 🌮 [Automating Local Git Repository Sync Operations](https://victoriacheng15.dev/blog/automating-local-git-repository-sync-operations.html)
+ - 💫 [Deciphering Linux File System Access Permissions](https://victoriacheng15.dev/blog/deciphering-linux-file-system-access-permissions.html)
  - 💫 [Migrating Serverless Workloads to Go](https://victoriacheng15.dev/blog/migrating-serverless-workloads-to-go.html)
- - 💫 [Automating My Local Dev Env](https://victoriacheng15.dev/blog/automating-my-local-dev-env.html)
- - 🌮 [Migrating Azure Infrastructure to OpenTofu](https://victoriacheng15.dev/blog/migrating-azure-infrastructure-to-opentofu.html)<!-- BLOG-POST-LIST:END -->
+ - 🌮 [Automating My Local Dev Env](https://victoriacheng15.dev/blog/automating-my-local-dev-env.html)<!-- BLOG-POST-LIST:END -->
 
 </details>
