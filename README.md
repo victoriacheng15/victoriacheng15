@@ -55,10 +55,10 @@ I'm Victoria. Software Developer focused on:
 <summary>See blogs!</summary>
   
 <!-- BLOG-POST-LIST:START -->
- - 💯 [Isolating Local Git Workspace Clutter](https://victoriacheng15.dev/blog/isolating-local-git-workspace-clutter.html)
- - 🌮 [Automating Local Git Repository Sync Operations](https://victoriacheng15.dev/blog/automating-local-git-repository-sync-operations.html)
+ - 💯 [Cutting CI Time and Runner Costs](https://victoriacheng15.dev/blog/cutting-ci-time-and-runner-costs.html)
+ - 🌮 [Isolating Local Git Workspace Clutter](https://victoriacheng15.dev/blog/isolating-local-git-workspace-clutter.html)
+ - 💫 [Automating Local Git Repository Sync Operations](https://victoriacheng15.dev/blog/automating-local-git-repository-sync-operations.html)
  - 💫 [Deciphering Linux File System Access Permissions](https://victoriacheng15.dev/blog/deciphering-linux-file-system-access-permissions.html)
- - 💫 [Migrating Serverless Workloads to Go](https://victoriacheng15.dev/blog/migrating-serverless-workloads-to-go.html)
- - 🌮 [Automating My Local Dev Env](https://victoriacheng15.dev/blog/automating-my-local-dev-env.html)<!-- BLOG-POST-LIST:END -->
+ - 🌮 [Migrating Serverless Workloads to Go](https://victoriacheng15.dev/blog/migrating-serverless-workloads-to-go.html)<!-- BLOG-POST-LIST:END -->
 
 </details>
